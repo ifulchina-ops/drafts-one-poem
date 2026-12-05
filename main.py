@@ -8,7 +8,8 @@ TITLE = "Everything"
 # One scene: a phone counter, a data transfer, and the single draft
 # that has to cross over with everything else. The draft is one
 # sentence about a mango tree, never edited in two years, because
-# editing it would admit the tree kept growing without him.
+# editing it would admit the tree kept growing without him; left
+# untouched, the sentence stays in the present tense.
 STANZAS = [
     [
         "The boy at the phone counter asks",
@@ -24,7 +25,7 @@ STANZAS = [
         "Dad, the mango tree finally fruited.",
         "He planted it the year I was born",
         "and checked it every dry season,",
-        "knocking the trunk like a door,",
+        "pressing his palm flat to the trunk,",
         "saying, next year. Next year",
         "it fruited the month after the funeral.",
     ],
@@ -39,7 +40,7 @@ STANZAS = [
     [
         "The progress bar fills. The draft",
         "crosses over with everything else,",
-        "patient as seed in a pocket.",
+        "patient as a seed in a shirt pocket.",
         '"All done," the boy says, handing it back.',
         "Somewhere in the new phone",
         "my father is still about to hear",

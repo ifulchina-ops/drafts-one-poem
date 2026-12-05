@@ -46,7 +46,7 @@ Four stanzas, one movement each:
 - **The seed/pocket simile** ties the draft to the tree's own biology:
   both are carried, dormant, and full of a future that will not be
   delivered.
-- **Length discipline.** The full text is 928 characters, inside the
+- **Length discipline.** The full text is 941 characters, inside the
   1–1000 gate, and `main.py` asserts the limit before writing
   `/output/entry.txt`.
 
