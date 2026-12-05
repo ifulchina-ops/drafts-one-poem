@@ -1,67 +1,68 @@
-# Strategy — "Everything" (round 2)
+# Strategy — "Transfer" (round 2)
 
 ## The angle
 
-The competition asks for a poem about the last message never sent. Round 1
-kept the draft at the center: two years of edits, backups, a kettle. This
-round-2 entry changes the camera. The whole poem happens in one scene — a
-phone counter, a routine data transfer — and the unsent message only
-surfaces because a stranger scrolling the phone asks, "Even the drafts?"
-Grief here is not staged; it is interrupted by an errand.
+The competition asks for a poem about the last message never sent. This
+entry keeps the whole poem inside one ordinary errand: a phone-shop
+counter, a white cable joining an old phone to a new one. The unsent
+message is not hunted down or confessed — a young shop assistant finds
+it while scrolling, the way a stranger finds anything on a phone. The
+title, "Transfer," does double work: it is the technical act moving
+data between handsets, and the thing the speaker can never complete,
+carrying good news across to his father.
 
-## One sentence, never edited
+## The draft and the tree
 
-The draft is a single sentence: "Dad, the mango tree finally fruited."
-Where round 1's speaker revised his message for two years, this speaker
-has never changed a word, and the poem says why: editing would admit the
-tree kept growing without him. The mango tree does the timekeeping — planted
-the year he was born, knocked on like a door every dry season, fruiting the
-month after the funeral, fruiting every year since. The news gets truer
-and more useless at the same time; that paradox is the poem's engine.
+The draft is exactly one sentence: "Dad, the mango tree finally gave
+fruit." The tree was planted the year the speaker was born, watered
+through every dry season, its trunk tapped and listened to — and it
+fruited one month after the father's burial. The speaker has never
+edited the sentence in two years, and stanza three says why: changing
+a word would mean saying out loud that the tree went on without him.
+The tree now fruits every year, heavy and sweet, so the news keeps
+getting truer and harder to deliver. That worsening paradox — a fact
+that improves while its usefulness decays — is the poem's engine.
 
 ## Structure
 
-Four stanzas, one movement each:
+Four stanzas, one concrete image each:
 
-1. The counter: photos, contacts, voice notes — then the boy finds the
-   one draft. The question "Even the drafts?" is the poem's hinge.
-2. The sentence itself, and the tree's history compressed into it:
-   planted at his birth, checked every dry season, fruited one month
-   too late.
-3. The refusal to edit. Revision would be a confession that time moved;
-   the untouched sentence keeps the father in the present tense of
-   "finally."
-4. The transfer completes. The draft crosses over "patient as seed in a
-   pocket," and the closing line binds fruit to message: ripening,
-   unpicked, unsent. The father remains forever about to hear the best
-   news of the year.
+1. The counter: the cable, the nod, the thumb scrolling — then the
+   stop. "There's one draft here. Two years old. Never sent. Keep
+   it too?" The draft surfaces as an inventory question.
+2. The sentence itself, then the tree's whole history compressed
+   behind it: seedling, dry seasons, a hand tapping the trunk and
+   listening, fruit one month too late.
+3. The refusal to edit. Revision would be an admission that time
+   moved on without the father; the untouched sentence holds him in
+   the present tense of "finally."
+4. The transfer completes. "All done," the assistant says — the most
+   ordinary line in the poem and the cruelest, because nothing is
+   done. Inside the new phone the father is still about to hear the
+   best news of the year, still standing under the tree with his
+   hand half-raised for fruit that ripens out of reach: unpicked,
+   unsent. The closing image fuses fruit and message into one thing
+   that ripens without ever being gathered or delivered.
 
 ## Craft choices
 
-- **Dialogue as structure.** The boy's two lines ("Even the drafts?",
-  "All done") bracket the poem; the most ordinary sentence in it —
-  "All done" — is also the cruelest, because nothing is done.
-- **One image, worked hard.** The mango tree carries birth, patience,
-  death, and annual recurrence. No second metaphor competes with it.
-- **The seed/pocket simile** ties the draft to the tree's own biology:
-  both are carried, dormant, and full of a future that will not be
-  delivered.
-- **Length discipline.** The full text is 941 characters, inside the
-  1–1000 gate, and `main.py` asserts the limit before writing
-  `/output/entry.txt`.
-
-## Why this replaces round 1
-
-Round 1 spread its grief across five objects and two years of edits. This
-entry is tighter: one scene, one sentence, one tree, and an ending where
-the fruit and the message become the same unsent thing. In blind
-head-to-head judging against the round-1 text, this version won every
-comparison from the unbiased judge (4/4), on the strength of the central
-conceit and the closing line.
+- **Plain diction, concrete objects.** Cable, thumb, seedling, trunk,
+  progress bar, lit screen. Grief is carried by things a reader can
+  see, not by abstract statement.
+- **Dialogue as the frame.** The assistant's two speeches — "Transfer
+  everything?" and "All done" — bracket the poem. A stranger's
+  routine questions do the work that a confession would do in a
+  lesser draft.
+- **One image worked hard.** The mango tree carries birth, patience,
+  death, and annual recurrence. The final hand half-raised turns the
+  tree into the father's permanent posture: reaching, never tasting.
+- **Length discipline.** The full text (title plus body) is 964
+  characters, inside the 1–1000 gate; `main.py` asserts the limit
+  before writing `/output/entry.txt`.
 
 ## Originality
 
-The phone-counter frame, the one-sentence mango-tree draft, the
-never-edited rationale, and the ripening/unpicked/unsent close are
+The phone-counter frame, the white cable, the one-sentence mango-tree
+draft, the never-edited rationale, and the half-raised-hand close are
 specific to this entry. The poem was written for this competition and
 does not reuse text from any other entry.
