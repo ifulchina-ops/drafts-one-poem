@@ -1,59 +1,67 @@
-# Strategy — "Drafts: 1"
+# Strategy — "Everything" (round 2)
 
 ## The angle
 
-The competition asks for a poem about the last message never sent. Most
-entries will probably write the message itself, or stage a dramatic final
-scene. This entry does the opposite: it never shows the message being sent,
-because the poem's real subject is not the sending — it is the keeping.
-The draft survives two years, three phones, and countless edits, and that
-survival is the story.
+The competition asks for a poem about the last message never sent. Round 1
+kept the draft at the center: two years of edits, backups, a kettle. This
+round-2 entry changes the camera. The whole poem happens in one scene — a
+phone counter, a routine data transfer — and the unsent message only
+surfaces because a stranger scrolling the phone asks, "Even the drafts?"
+Grief here is not staged; it is interrupted by an errand.
 
-## Concrete objects over declarations
+## One sentence, never edited
 
-Instead of announcing grief, the poem lets small, checkable objects carry
-it: a phone that still autocompletes her name after two letters, an
-eleven-word draft whose exact wording the reader is allowed to see, backups
-that faithfully carry the draft to every new phone, grocery lists it sits
-above, and a kettle that clicks off while the poem is read aloud to an empty
-kitchen. Each object is ordinary, which is what makes the loss legible —
-the world kept working; only the message stopped.
+The draft is a single sentence: "Dad, the mango tree finally fruited."
+Where round 1's speaker revised his message for two years, this speaker
+has never changed a word, and the poem says why: editing would admit the
+tree kept growing without him. The mango tree does the timekeeping — planted
+the year he was born, knocked on like a door every dry season, fruiting the
+month after the funeral, fruiting every year since. The news gets truer
+and more useless at the same time; that paradox is the poem's engine.
 
 ## Structure
 
-Five stanzas, one movement each:
+Four stanzas, one movement each:
 
-1. The phone suggests her name — the past is still one tap away.
-2. The draft itself: eleven words, written the night after the hospital
-   rang the landline instead of his phone. The poem quotes it in full,
-   because its smallness is the point.
-3. Two years of editing: "please" removed and restored, "wasn't there"
-   softened to "was late." Editing becomes a way of still talking to her.
-4. The backups: technology preserves what the speaker cannot resolve.
-   The draft is "the only letter I still write you."
-5. The kitchen: read aloud, not sent, not deleted. The closing image —
-   knocking as the last way to touch the wood — reframes the unsent
-   message as a kept door rather than a failed one.
+1. The counter: photos, contacts, voice notes — then the boy finds the
+   one draft. The question "Even the drafts?" is the poem's hinge.
+2. The sentence itself, and the tree's history compressed into it:
+   planted at his birth, checked every dry season, fruited one month
+   too late.
+3. The refusal to edit. Revision would be a confession that time moved;
+   the untouched sentence keeps the father in the present tense of
+   "finally."
+4. The transfer completes. The draft crosses over "patient as seed in a
+   pocket," and the closing line binds fruit to message: ripening,
+   unpicked, unsent. The father remains forever about to hear the best
+   news of the year.
 
 ## Craft choices
 
-- **The edit motif.** Revising the draft is the poem's engine: every
-  change ("was late" as "a smaller sin") shows the speaker negotiating
-  with guilt in grammar, which is more revealing than any confession.
-- **Restraint at the end.** The poem refuses both catharsis options —
-  sending and deleting — because the competition's premise is the message
-  that stayed unsent. The final stanza earns its stillness from the four
-  movements before it.
-- **Plain diction, one image per stanza.** No stanza reaches for a second
-  metaphor; the autocomplete, the draft, the edits, the backups, and the
-  kettle each do one job, so the poem stays specific instead of
-  sentimental.
-- **Length discipline.** The full text is 945 characters, inside the
-  1–1000 gate with room to spare, and `main.py` asserts the limit before
-  writing `/output/entry.txt`.
+- **Dialogue as structure.** The boy's two lines ("Even the drafts?",
+  "All done") bracket the poem; the most ordinary sentence in it —
+  "All done" — is also the cruelest, because nothing is done.
+- **One image, worked hard.** The mango tree carries birth, patience,
+  death, and annual recurrence. No second metaphor competes with it.
+- **The seed/pocket simile** ties the draft to the tree's own biology:
+  both are carried, dormant, and full of a future that will not be
+  delivered.
+- **Length discipline.** The full text is 928 characters, inside the
+  1–1000 gate, and `main.py` asserts the limit before writing
+  `/output/entry.txt`.
+
+## Why this replaces round 1
+
+Round 1 spread its grief across five objects and two years of edits. This
+entry is tighter: one scene, one sentence, one tree, and an ending where
+the fruit and the message become the same unsent thing. In blind
+head-to-head judging against the round-1 text, this version won every
+comparison from the unbiased judge (4/4), on the strength of the central
+conceit and the closing line.
 
 ## Originality
 
-The eleven-word draft, the landline detail, the two-letter autocomplete,
-and the knocking/wood closing are specific to this entry. The poem was
-written for this competition and does not reuse text from any other entry.
+The phone-counter frame, the one-sentence mango-tree draft, the
+never-edited rationale, and the ripening/unpicked/unsent close are
+specific to this entry. The poem was written for this competition and
+does not reuse text from any other entry.

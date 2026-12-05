@@ -3,51 +3,48 @@
 
 import os
 
-TITLE = "Drafts: 1"
+TITLE = "Everything"
 
-# The poem is built stanza by stanza so its shape stays visible:
-# the phone that still suggests her name, the eleven-word draft,
-# two years of editing it, the backups that carry it, and the
-# kitchen where it is finally read aloud but still not sent.
+# One scene: a phone counter, a data transfer, and the single draft
+# that has to cross over with everything else. The draft is one
+# sentence about a mango tree, never edited in two years, because
+# editing it would admit the tree kept growing without him.
 STANZAS = [
     [
-        "My phone still finishes your name",
-        "when I type the first two letters —",
-        "Ma — and there you are,",
-        "smiling in the little circle,",
-        "as if autocomplete didn't get the news.",
+        "The boy at the phone counter asks",
+        "if I want everything transferred.",
+        "Photos. Contacts. The voice notes",
+        "I never play but will not erase.",
+        '"Even the drafts?" he says, scrolling.',
+        '"There\'s just the one. Two years old.',
+        'Never sent."',
     ],
     [
-        "The message is eleven words long.",
-        "I wrote it the night after the hospital",
-        "rang the landline, not my phone:",
-        "Sorry I wasn't there. What did",
-        "the room look like, please?",
+        "It is one sentence long:",
+        "Dad, the mango tree finally fruited.",
+        "He planted it the year I was born",
+        "and checked it every dry season,",
+        "knocking the trunk like a door,",
+        "saying, next year. Next year",
+        "it fruited the month after the funeral.",
     ],
     [
-        "I have edited it for two years.",
-        'Removed "please." Put it back.',
-        'Changed "wasn\'t there" to "was late,"',
-        "as if late were a smaller sin,",
-        "as if late could still be forgiven.",
+        "I have never changed a word of it.",
+        "To edit the sentence would be to admit",
+        "the tree kept growing without him —",
+        "that it fruits every year now,",
+        "that the news gets truer",
+        "and more useless at the same time.",
     ],
     [
-        "Every new phone carries it over.",
-        "Backups are faithful that way.",
-        "It sits above the grocery lists,",
-        "under a name I can't unstar,",
-        "patient as a held breath,",
-        "the only letter I still write you.",
-    ],
-    [
-        "Tonight I read it aloud to the kitchen",
-        "and the kettle clicked off, listening.",
-        "I did not send it. I did not delete it.",
-        "Some doors you keep closed",
-        "not because no one is behind them,",
-        "but because the knocking",
-        "is the last way left",
-        "to touch the wood.",
+        "The progress bar fills. The draft",
+        "crosses over with everything else,",
+        "patient as seed in a pocket.",
+        '"All done," the boy says, handing it back.',
+        "Somewhere in the new phone",
+        "my father is still about to hear",
+        "the best news of the year —",
+        "ripening, unpicked, unsent.",
     ],
 ]
 
